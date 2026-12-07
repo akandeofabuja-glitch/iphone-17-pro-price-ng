@@ -157,9 +157,8 @@
 
 <div class="sisters">
 <h2>More guides</h2>
-<p>More from iPhone Price Nigeria: our iPhone price guides on GitBook and GitLab Pages.</p>
+  <p>More from iPhone Price Nigeria: our iPhone price guide on <a href="https://iphone-12-pro-vs-13-c0d4d6.gitlab.io/">GitLab Pages</a>.</p>
 </div>
-
 <footer>
 <p>iPhone Price Nigeria — price guides and buying advice for iPhone buyers in Nigeria.</p>
 </footer>
